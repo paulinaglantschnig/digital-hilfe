@@ -24,28 +24,25 @@ export default function DigitalhilfeWebsite() {
     { title: "Medien & KI", icon: Brain, items: ["KI als Alltagshelfer", "Fake-News erkennen", "WhatsApp richtig nutzen"] },
   ];
 
-  /* REVIEWS DATEN AUSKOMMENTIERT (damit Vercel nicht wegen 'unused-vars' abbricht)
+   
   const reviews = [
     {
       name: "Hannelore M.",
       location: "Bisamberg",
       text: "Paulina hat mir mit einer Engelsgeduld erklärt, wie ich Fotos per WhatsApp verschicke. Jetzt kann ich endlich Bilder von meinen Enkeln sehen!",
-      stars: 5
     },
     {
       name: "Dr. Gerhard W.",
       location: "Korneuburg",
       text: "Die Einrichtung der ID Austria war für mich ein Buch mit sieben Siegeln. Dank der Hilfe von Paulina hat alles innerhalb einer Stunde geklappt.",
-      stars: 5
     },
     {
-      name: "Marianne & Josef",
-      location: "Langenzersdorf",
-      text: "Wir hatten Angst, etwas falsch zu machen. Paulina hat uns die Scheu vor dem Tablet genommen. Sehr kompetent und freundlich!",
-      stars: 5
+      name: "Renate und Dieter B.",
+      location: "Wien",
+      text: "Du hast uns bei ID Austria und ChatGPT sehr geholfen und uns neue Funktionen verständlich erklärt. Besonders hilfreich fanden wir, dass du uns verschiedene Apps gezeigt und deren Vor- und Nachteile so klar und nachvollziehbar erklärt hast.",
     }
   ];
-  */
+  
 
   const faqs = [
     { 
@@ -54,7 +51,7 @@ export default function DigitalhilfeWebsite() {
     },
     { 
       q: "Kommen Sie direkt zu mir nach Hause?", 
-      a: "Ja, ich besuche Sie gerne in Ihrer gewohnten Umgebung in Bisamberg und der näheren Umgebung (Korneuburg, Langenzersdorf, etc.)." 
+      a: "Ja, ich besuche Sie gerne in Ihrer gewohnten Umgebung in Bisamberg und der näheren Umgebung (Korneuburg, Langenzersdorf, etc.) sowie in Wien." 
     },
     { 
       q: "Was ist, wenn ich danach wieder etwas vergesse?", 
@@ -147,22 +144,18 @@ export default function DigitalhilfeWebsite() {
         </div>
       </section>
 
-      {/* REVIEWS VISUELL AUSKOMMENTIERT
+ {/*     
       <section className="py-24 px-6 bg-slate-50 overflow-hidden">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-black mb-4 text-slate-900 tracking-tight">Was Kunden sagen</h2>
-            <p className="text-lg text-slate-500 font-medium">Erfahrungen aus der Nachbarschaft</p>
+            <p className="text-lg text-slate-500 font-medium">Erfahrungen</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {reviews.map((rev, i) => (
               <div key={i} className="bg-white p-8 rounded-[2.5rem] border border-slate-200 relative shadow-sm hover:shadow-xl transition-all duration-300">
                 <div className="flex mb-4 text-yellow-400">
-                  {[...Array(rev.stars)].map((_, s) => (
-                    <svg key={s} className="w-5 h-5 fill-current" viewBox="0 0 20 20 text-yellow-400">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                    </svg>
-                  ))}
+                  
                 </div>
                 <p className="text-slate-700 italic mb-8 leading-relaxed text-lg">&quot;{rev.text}&quot;</p>
                 <div>
@@ -174,7 +167,8 @@ export default function DigitalhilfeWebsite() {
           </div>
         </div>
       </section>
-      */}
+        */}
+      
 
       {/* Über mich */}
       <section className="py-28 px-6 bg-[#0f172a] text-white overflow-hidden relative">
@@ -307,8 +301,11 @@ export default function DigitalhilfeWebsite() {
       <footer className="py-12 text-center">
         <div className="w-20 h-1 bg-slate-200 mx-auto mb-8 rounded-full"></div>
         <p className="text-slate-400 font-bold tracking-widest text-xs uppercase">
-          © {new Date().getFullYear()} Digitalhilfe Paulina • Bisamberg & Umgebung
+          © {new Date().getFullYear()} Digitalhilfe Paulina 
         </p>
+        <a href="/impressum" className="text-sky-600 hover:text-sky-800 transition font-medium text-sm">
+          Impressum
+        </a>
       </footer>
     </div>
   );
