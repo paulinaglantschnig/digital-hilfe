@@ -356,7 +356,6 @@ Danke`,
                     {/* Unterer Bereich: Name und Ort */}
                     <div className="mt-4 md:mt-6">
                       <p className="font-bold text-slate-900 text-base md:text-lg">{rev.name}</p>
-                      <p className="text-xs md:text-sm text-sky-600 font-bold uppercase tracking-wider">{rev.location}</p>
                     </div>
                   </div>
                 </div>
