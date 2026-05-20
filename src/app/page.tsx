@@ -86,13 +86,22 @@ Danke`,
 
   // NEU: Referenz und Funktion für das Leistungen-Karussell
   const leistungenRef = useRef<HTMLDivElement>(null);
+  // Smarte Scroll-Funktion, die sich an die Handy-Breite anpasst
   const scrollLeistungen = (direction: 'left' | 'right') => {
     if (leistungenRef.current) {
-      const scrollAmount = 320; // Scrollt ungefähr eine Kartenbreite weiter
-      leistungenRef.current.scrollBy({
-        left: direction === 'left' ? -scrollAmount : scrollAmount,
-        behavior: 'smooth' // Sorgt für eine weiche, flüssige Bewegung
-      });
+      // 1. Wir holen uns die erste Karte in der Liste
+      const firstCard = leistungenRef.current.firstElementChild as HTMLElement;
+      
+      if (firstCard) {
+        // 2. Wir berechnen die exakte Breite der Karte + 24px Abstand (gap-6)
+        const scrollAmount = firstCard.offsetWidth + 24; 
+        
+        // 3. Wir scrollen exakt um eine Kartenbreite weiter
+        leistungenRef.current.scrollBy({
+          left: direction === 'left' ? -scrollAmount : scrollAmount,
+          behavior: 'smooth'
+        });
+      }
     }
   };
 
@@ -381,7 +390,7 @@ Danke`,
           <div className="mt-10 md:mt-16 text-center flex justify-center px-4 md:px-0">
             {/* WICHTIG: Ersetze den Link im href="" mit deinem echten Google Maps Link! */}
             <a 
-              href="https://g.page/r/DEIN_LINK_HIER/review" 
+              href="https://maps.app.goo.gl/mz5DXbdUde3h25DW9" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="w-full sm:w-auto inline-flex justify-center items-center gap-2 md:gap-3 bg-white border-2 border-slate-200 text-slate-700 px-5 py-3.5 md:px-8 md:py-4 rounded-full font-bold text-sm md:text-base hover:border-sky-600 hover:text-sky-600 hover:shadow-lg transition-all group"
