@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Impressum | DigitalBrücke e.U. | Digitalhilfe Paulina",
+  title: "Impressum",
   description:
     "Impressum und gesetzliche Angaben gemäß § 5 ECG, § 14 UGB, § 63 GewO und § 25 MedienG für DigitalBrücke e.U. (Digitalhilfe Paulina).",
 };
